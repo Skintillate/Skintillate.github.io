@@ -1,0 +1,22 @@
+---
+layout: page
+ref: blog
+parent: ""
+schema_type: CollectionPage
+title: Skin, Hair & Nail Care Blog | Skintillate Skin Clinic, Salem
+description: Plain-language skin, hair and nail care guides for Salem's seasons from Dr. Kiruthika's Skintillate Skin Clinic, covering dry skin, hair fall and fungal infections.
+heading: Skin and hair care, season by season
+nav_title: Blog
+---
+{% include vars.html -%}
+<section class="page-hero container">
+  <p class="eyebrow">{% include icon.html name="leaf" %}<span>{{ t.blog_eyebrow }}</span></p>
+  <h1>{{ page.heading }}</h1>
+  <p class="lead">{{ t.blog_lead }}</p>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    {% include post-cards.html heading="h2" %}
+  </div>
+</section>

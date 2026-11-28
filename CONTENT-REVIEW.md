@@ -27,6 +27,18 @@ Once a page is approved, set `last_reviewed:` in its front matter to the approva
 | Chemical Peels | Confirm the peels listed (salicylic, glycolic, lactic, mandelic, Jessner's, TCA) and that HydraFacial is offered. |
 | Anti-Ageing, Botox & Fillers | Confirm skin boosters, hyperhidrosis treatment, and filler areas (under-eye, cheeks, lips, chin, jawline). |
 
+## Blog articles
+
+The three articles in `blog/` were drafted for the website and need your review before they go live. Please check:
+
+- [ ] The advice is medically correct and reflects how you would counsel patients (bathing and moisturiser advice, heel care, hair tests, antifungal treatment and prevention).
+- [ ] **Dry skin:** the guidance on coconut oil, urea or lactic acid for heels, and the "when to see a doctor" list.
+- [ ] **Hair fall:** the tests listed are ones you would order, and the description of PRP and GFC is acceptable. Is a hair pull test part of your routine?
+- [ ] **Fungal infections:** the statement that infections have become harder to clear in India, the warning about steroid combination creams, and the treatment duration in the FAQ.
+- [ ] Nothing reads as a guarantee or a superlative, and nothing conflicts with NMC advertising guidelines.
+
+Once an article is approved, add `last_reviewed:` with the date to its front matter. The page then shows "Medically reviewed by Dr. Kiruthika S.".
+
 ## Other pages
 
 - **Privacy policy** (`privacy.html`): drafted for the analytics set-up. Please read it, and have it checked by whoever advises the clinic on data-protection rules.

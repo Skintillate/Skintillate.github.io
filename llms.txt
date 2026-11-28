@@ -36,6 +36,15 @@ The treatment pages are general patient information reviewed by Dr. Kiruthika. T
 {% for s in site.data.services -%}
 - [{{ s.en.name }}]({{ "/services/" | append: s.slug | append: "/" | absolute_url }}): {{ s.en.blurb }}
 {% endfor %}
+## Blog
+
+General-information articles, each written for patients in Salem. They do not replace a consultation.
+
+- [All articles]({{ "/blog/" | absolute_url }})
+{% assign posts = site.pages | where: "layout", "post" | sort: "published" | reverse -%}
+{% for p in posts -%}
+- [{{ p.heading }}]({{ p.url | absolute_url }}): {{ p.excerpt | default: p.description }}
+{% endfor %}
 ## Optional
 
 - [Sitemap]({{ "/sitemap.xml" | absolute_url }})
