@@ -308,13 +308,14 @@ h3 { font-size: 1.45rem; }
 .aside-card .btn { width: 100%; }
 .doctor-mini { display: flex; gap: 14px; align-items: center; text-decoration: none; color: var(--ink); }
 .doctor-mini:hover { border-color: var(--rose-soft); color: var(--ink); }
-.doctor-mini img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top; }
-.doctor-mini span { display: block; font-size: .9rem; color: var(--muted); line-height: 1.4; }
+.doctor-mini img { flex: none; width: 64px; height: 64px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: top; }
+.doctor-mini > span { min-width: 0; }
+.doctor-mini > span > span { display: block; font-size: .9rem; color: var(--muted); line-height: 1.4; } /* direct children only: the inner .nowrap "Ex-Senior" stays inline */
 .doctor-mini strong { display: block; font-size: 1.05rem; color: var(--ink); }
 .doctor-mini-label { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem !important; color: var(--sage) !important; }
 @media (max-width: 960px) {
   .service-layout { grid-template-columns: 1fr; }
-  .service-aside { position: static; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .service-aside { position: static; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: start; }
 }
 
 .prose { max-width: 70ch; min-width: 0; } /* min-width lets wide tables scroll inside .table-wrap instead of widening the page on phones */
