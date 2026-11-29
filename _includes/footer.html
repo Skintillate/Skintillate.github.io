@@ -36,6 +36,15 @@
         <li><a href="{{ lp }}/contact/">{{ t.nav.contact }}</a></li>
         <li><a href="{{ clinic.instagram }}" rel="noopener" target="_blank">{% include icon.html name="instagram" %} @{{ clinic.instagram_handle }}</a></li>
       </ul>
+      {%- assign footer_posts = site.pages | where: "layout", "post" | where: "lang", lang | sort: "published" | reverse %}
+      {%- if footer_posts.size > 0 %}
+      <h2 class="footer-heading footer-heading-sub">{{ t.footer_articles | default: site.data.i18n.en.footer_articles }}</h2>
+      <ul class="footer-links">
+        {%- for p in footer_posts limit: 3 %}
+        <li><a href="{{ p.url }}">{{ p.nav_title | default: p.heading }}</a></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
     </div>
   </div>
   <div class="container footer-bottom">
