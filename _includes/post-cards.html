@@ -1,9 +1,9 @@
 {%- comment -%}
   Blog article cards, newest first. Pass `exclude` (a page URL) to leave one article out,
-  and `limit` to cap the number shown. `heading` sets the card title level (default h3).
+  `limit` to cap the number shown, and `posts` to show a given list instead of all articles. `heading` sets the card title level (default h3).
 {%- endcomment -%}
 {%- assign h = include.heading | default: "h3" -%}
-{%- assign posts = site.pages | where: "layout", "post" | where: "lang", lang | sort: "published" | reverse -%}
+{%- if include.posts -%}{%- assign posts = include.posts -%}{%- else -%}{%- assign posts = site.pages | where: "layout", "post" | where: "lang", lang | sort: "published" | reverse -%}{%- endif -%}
 {%- assign shown = 0 -%}
 <ul class="card-grid post-grid" role="list">
   {%- for p in posts %}
