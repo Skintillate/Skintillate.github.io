@@ -9,6 +9,7 @@ intro: Damp clothes, sweat that does not dry and humid air give fungi the condit
 season: Rainy season
 group: dermatology
 published: 2026-11-28
+last_reviewed: 2026-11-29
 conditions: [Tinea corporis (ringworm), Tinea cruris, Tinea pedis (athlete's foot), Pityriasis versicolor, Candidal intertrigo]
 related: clinical-dermatology,nail
 summary:

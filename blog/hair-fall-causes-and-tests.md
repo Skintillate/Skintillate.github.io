@@ -9,6 +9,7 @@ intro: Losing some hair every day is part of the normal hair cycle. Hair fall be
 season: All year
 group: hair-nail
 published: 2026-11-28
+last_reviewed: 2026-11-29
 conditions: [Telogen effluvium, Androgenetic alopecia, Alopecia areata, Seborrheic dermatitis]
 related: hair-loss,clinical-dermatology
 summary:

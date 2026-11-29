@@ -9,6 +9,7 @@ intro: Salem's winter is mild, but the cooler, drier air from December to Februa
 season: Winter care
 group: dermatology
 published: 2026-11-28
+last_reviewed: 2026-11-29
 conditions: [Xerosis (dry skin), Eczema, Cracked heels (heel fissures)]
 related: clinical-dermatology
 summary:
