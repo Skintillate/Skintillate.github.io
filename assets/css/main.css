@@ -172,6 +172,7 @@ h3 { font-size: 1.45rem; }
 .section-head p { color: var(--muted); }
 .page-hero { padding-top: clamp(28px, 5vw, 56px); padding-bottom: clamp(40px, 6vw, 64px); }
 .page-hero h1 { max-width: 24ch; }
+.service .page-hero h1, .service .page-hero .lead { max-width: none; } /* treatment and article headers use the full container width */
 
 /* ---------- Home hero ---------- */
 .hero { padding: clamp(32px, 6vw, 72px) 0 clamp(56px, 8vw, 96px); }
