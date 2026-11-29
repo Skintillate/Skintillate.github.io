@@ -1,0 +1,22 @@
+{%- comment -%}
+  Blog article cards, newest first. Pass `exclude` (a page URL) to leave one article out,
+  `limit` to cap the number shown, and `posts` to show a given list instead of all articles. `heading` sets the card title level (default h3).
+{%- endcomment -%}
+{%- assign h = include.heading | default: "h3" -%}
+{%- if include.posts -%}{%- assign posts = include.posts -%}{%- else -%}{%- assign posts = site.pages | where: "layout", "post" | where: "lang", lang | sort: "published" | reverse -%}{%- endif -%}
+{%- assign shown = 0 -%}
+<ul class="card-grid post-grid" role="list">
+  {%- for p in posts %}
+  {%- if p.url == include.exclude %}{% continue %}{% endif %}
+  {%- if include.limit and shown >= include.limit %}{% break %}{% endif %}
+  {%- assign shown = shown | plus: 1 %}
+  {%- assign minutes = p.content | number_of_words | divided_by: 200 | plus: 1 %}
+  <li class="card">
+    <p class="eyebrow eyebrow-list">{% include icon.html name="leaf" %}<span>{{ p.season }}</span></p>
+    <{{ h }} class="card-title"><a href="{{ p.url }}">{{ p.card_title | default: p.nav_title | default: p.heading }}</a></{{ h }}>
+    <p>{{ p.excerpt | default: p.description }}</p>
+    <p class="card-meta"><time datetime="{{ p.published | date: '%Y-%m-%d' }}">{{ p.published | date: "%-d %B %Y" }}</time> · {{ minutes }} {{ t.min_read }}</p>
+    <span class="card-more" aria-hidden="true">{{ t.read_article }} {% include icon.html name="arrow" %}</span>
+  </li>
+  {%- endfor %}
+</ul>

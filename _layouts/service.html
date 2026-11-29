@@ -64,4 +64,19 @@ layout: default
 </section>
 {%- endif %}
 
+{%- assign all_posts = site.pages | where: "layout", "post" | where: "lang", lang | sort: "published" | reverse -%}
+{%- assign related_posts = "" | split: "" -%}
+{%- for p in all_posts -%}
+  {%- assign refs = p.related | split: "," -%}
+  {%- if refs contains page.ref -%}{%- assign related_posts = related_posts | push: p -%}{%- endif -%}
+{%- endfor -%}
+{%- if related_posts.size > 0 %}
+<section class="section" aria-labelledby="articles-title">
+  <div class="container">
+    <h2 id="articles-title">{{ t.related_articles | default: site.data.i18n.en.related_articles }}</h2>
+    {% include post-cards.html posts=related_posts limit=3 heading="h3" %}
+  </div>
+</section>
+{%- endif %}
+
 {% include cta.html %}

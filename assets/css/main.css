@@ -172,6 +172,7 @@ h3 { font-size: 1.45rem; }
 .section-head p { color: var(--muted); }
 .page-hero { padding-top: clamp(28px, 5vw, 56px); padding-bottom: clamp(40px, 6vw, 64px); }
 .page-hero h1 { max-width: 24ch; }
+.service .page-hero h1, .service .page-hero .lead { max-width: none; } /* treatment and article headers use the full container width */
 
 /* ---------- Home hero ---------- */
 .hero { padding: clamp(32px, 6vw, 72px) 0 clamp(56px, 8vw, 96px); }
@@ -308,16 +309,17 @@ h3 { font-size: 1.45rem; }
 .aside-card .btn { width: 100%; }
 .doctor-mini { display: flex; gap: 14px; align-items: center; text-decoration: none; color: var(--ink); }
 .doctor-mini:hover { border-color: var(--rose-soft); color: var(--ink); }
-.doctor-mini img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top; }
-.doctor-mini span { display: block; font-size: .9rem; color: var(--muted); line-height: 1.4; }
+.doctor-mini img { flex: none; width: 64px; height: 64px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: top; }
+.doctor-mini > span { min-width: 0; }
+.doctor-mini > span > span { display: block; font-size: .9rem; color: var(--muted); line-height: 1.4; } /* direct children only: the inner .nowrap "Ex-Senior" stays inline */
 .doctor-mini strong { display: block; font-size: 1.05rem; color: var(--ink); }
 .doctor-mini-label { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem !important; color: var(--sage) !important; }
 @media (max-width: 960px) {
   .service-layout { grid-template-columns: 1fr; }
-  .service-aside { position: static; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .service-aside { position: static; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: start; }
 }
 
-.prose { max-width: 70ch; }
+.prose { max-width: 70ch; min-width: 0; } /* min-width lets wide tables scroll inside .table-wrap instead of widening the page on phones */
 .prose h2 { margin-top: 2em; }
 .prose h2:first-child { margin-top: 0; }
 .prose h3 { margin-top: 1.6em; font-size: 1.5rem; }
@@ -364,6 +366,7 @@ h3 { font-size: 1.45rem; }
 .footer-name { font: 600 1.6rem/1.2 var(--font-display); color: #fff; }
 .footer-doctor { opacity: .85; font-size: .92rem; }
 .footer-heading { font: 500 .8rem/1 var(--font-body); letter-spacing: .16em; text-transform: uppercase; color: var(--maroon-heading); margin-bottom: 1.2em; }
+.footer-heading-sub { margin-top: 2em; }
 .footer-links { list-style: none; padding: 0; margin: 0; }
 .footer-links li { padding: .25em 0; }
 .footer-links a { text-decoration: none; display: inline-flex; align-items: center; gap: .4em; }
@@ -400,3 +403,33 @@ h3 { font-size: 1.45rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+/* ---------- Blog ---------- */
+.post .page-hero { padding-bottom: clamp(28px, 4vw, 40px); }
+.post-meta { display: flex; flex-wrap: wrap; gap: 4px 1.2em; margin: 1.4rem 0 0; color: var(--muted); font-size: .92rem; }
+.post-meta span + span::before { content: "·"; margin-right: 1.2em; color: var(--rose-soft); }
+.card-meta { font-size: .88rem !important; margin-bottom: 1rem; }
+.post-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.post-grid .card-title { font-size: 1.6rem; }
+.card p.eyebrow { color: var(--sage); font-size: .8rem; margin-bottom: .7rem; } /* beats ".card p" so the sage label stays sage */
+
+/* "In short" summary: sage marks information, never action */
+.takeaways { background: var(--sage-tint); border-radius: var(--radius); padding: 22px 24px; margin: 0 0 2.2em; }
+.takeaways-title { display: flex; align-items: center; gap: .45em; font: 500 .8rem/1 var(--font-body); letter-spacing: .16em; text-transform: uppercase; color: var(--sage); margin: 0 0 .9em; }
+.takeaways ul { list-style: none; padding: 0; margin: 0; }
+.takeaways li { margin: .5em 0; padding-left: 1.6em; position: relative; }
+.takeaways li::before { content: ""; position: absolute; left: .2em; top: .62em; width: .45em; height: .45em; border-radius: 50%; background: var(--sage); }
+.takeaways li:first-child { margin-top: 0; }
+.takeaways li:last-child { margin-bottom: 0; }
+
+/* "When to see a doctor" call-out inside article text */
+.prose .callout { background: var(--tint); border-radius: var(--radius); padding: 20px 24px; margin: 1.8em 0; color: var(--ink); }
+.prose .callout > :first-child { margin-top: 0; }
+.prose .callout > :last-child { margin-bottom: 0; }
+.prose .callout ul { margin: .6em 0 0; }
+.prose .callout strong:first-child { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; letter-spacing: -.005em; }
+.prose .table-wrap { overflow-x: auto; margin: 1.2em 0; }
+.prose .table-wrap table { margin: 0; }
+@media (max-width: 560px) { .prose .table-wrap th, .prose .table-wrap td { padding: 9px 8px; font-size: .9rem; line-height: 1.5; } }
+.post-grid .card-meta { margin-top: auto; }
+.post-grid .card-more { margin-top: 0; }

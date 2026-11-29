@@ -17,7 +17,7 @@
 {%- endif %}
 
 {%- assign og_image = page.og_image | default: "/assets/img/og-image.jpg" %}
-<meta property="og:type" content="website">
+<meta property="og:type" content="{% if page.parent == 'blog' and page.url != '/blog/' %}article{% else %}website{% endif %}">
 <meta property="og:site_name" content="{{ clinic.name | escape }}">
 <meta property="og:title" content="{{ page.og_title | default: page.title | escape }}">
 <meta property="og:description" content="{{ page.description | strip | escape }}">

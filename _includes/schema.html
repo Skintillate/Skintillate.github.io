@@ -116,6 +116,14 @@
       {%- if page.schema_type == "MedicalWebPage" %},
       "specialty": "Dermatology"
       {%- endif %}
+      {%- if page.parent == "blog" and page.url != "/blog/" %},
+      "headline": {{ page.heading | jsonify }},
+      "datePublished": {{ page.published | date: "%Y-%m-%d" | jsonify }},
+      "dateModified": {{ page.modified | default: page.last_reviewed | default: page.published | date: "%Y-%m-%d" | jsonify }},
+      "author": { "@id": {{ doctor_id | jsonify }} },
+      "publisher": { "@id": {{ clinic_id | jsonify }} },
+      "image": {{ page.og_image | default: "/assets/img/og-image.jpg" | absolute_url | jsonify }}
+      {%- endif %}
       {%- if page.last_reviewed %},
       "lastReviewed": {{ page.last_reviewed | date: "%Y-%m-%d" | jsonify }},
       "reviewedBy": { "@id": {{ doctor_id | jsonify }} }
@@ -132,6 +140,9 @@
         { "@type": "ListItem", "position": 1, "name": {{ t.nav.home | jsonify }}, "item": {{ lp | append: "/" | absolute_url | jsonify }} },
         {%- if page.parent == "services" %}
         { "@type": "ListItem", "position": 2, "name": {{ t.nav.services | jsonify }}, "item": {{ services_url | jsonify }} },
+        { "@type": "ListItem", "position": 3, "name": {{ page.nav_title | default: page.heading | jsonify }}, "item": {{ page_url | jsonify }} }
+        {%- elsif page.parent == "blog" and page.url != "/blog/" %}
+        { "@type": "ListItem", "position": 2, "name": {{ t.nav.blog | jsonify }}, "item": {{ lp | append: "/blog/" | absolute_url | jsonify }} },
         { "@type": "ListItem", "position": 3, "name": {{ page.nav_title | default: page.heading | jsonify }}, "item": {{ page_url | jsonify }} }
         {%- else %}
         { "@type": "ListItem", "position": 2, "name": {{ page.nav_title | default: page.heading | jsonify }}, "item": {{ page_url | jsonify }} }

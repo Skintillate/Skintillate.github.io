@@ -13,6 +13,7 @@ It's a static site built with [Jekyll](https://jekyllrb.com/). GitHub Pages buil
 | Interface text: menu, buttons, footer, address lines | `_data/i18n/en.yml` |
 | Home, doctor, clinic, contact pages | `index.html`, `dr-kiruthika.html`, `clinic.html`, `contact.html` |
 | Treatment pages (one per treatment) | `services/*.md` |
+| Blog articles (one file per article) and the blog index | `blog/*.md`, `blog/index.html` |
 | Page templates | `_layouts/`, `_includes/` |
 | Styles | `assets/css/main.css` |
 | Optimised images, icons, social-share image | `assets/img/` |
@@ -27,6 +28,20 @@ It's a static site built with [Jekyll](https://jekyllrb.com/). GitHub Pages buil
 - No superlatives such as "best" or "No. 1".
 - No guaranteed results.
 - No patient testimonials or before/after claims.
+
+## Blog
+
+Each article is one Markdown file in `blog/`; the blog index, the "Keep reading" section and `llms.txt` update by themselves. To add one, copy an existing file and change:
+
+- `title`, `description` (search listing), `heading` (page title), `nav_title` (short name for cards and breadcrumb), `excerpt` (card text), `intro` (opening paragraph)
+- `season` (small label, e.g. "Winter care") and `group` (`dermatology` or `hair-nail`)
+- `published` (date), `summary` (the "In short" points), `faq`, `related` (treatment refs from `_data/services.yml`) and `conditions`
+
+**Weekly updates:** when you change an article, set `modified:` to that date. The page then shows "Updated", and Google gets the new date in the sitemap and structured data. Keep each article's file name, because it is its web address and keeps its Google ranking from year to year.
+
+**Timing:** publish seasonal articles two to three months before the season, so Google has indexed them by the time people search.
+
+The same content rules apply as for treatment pages. Set `last_reviewed:` only after Dr. Kiruthika has approved the article; until then the page does not claim medical review.
 
 ## Medical review
 

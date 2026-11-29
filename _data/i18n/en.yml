@@ -10,6 +10,7 @@ nav:
   services: Treatments
   doctor: Dr. Kiruthika
   clinic: Our Clinic
+  blog: Blog
   contact: Contact
 breadcrumb_label: Breadcrumb
 
@@ -54,6 +55,21 @@ reviewed_by: Medically reviewed by
 last_updated: Last updated
 disclaimer: This page is for general information and is not a substitute for a consultation. Whether a treatment suits you, how many sessions you need and the results you can expect differ from person to person, and are discussed during your visit.
 
+# Blog
+blog_title: Skin and hair care blog
+blog_eyebrow: Blog
+blog_lead: Plain-language guides from Skintillate Skin Clinic on common skin, hair and nail problems in Salem's seasons. They are for general information, and a consultation is the way to know what is right for you.
+blog_empty: New articles are on the way.
+read_article: Read article
+min_read: min read
+published_on: Published
+updated_on: Updated
+in_short: In short
+blog_disclaimer: This article is for general information and does not replace a consultation. If a skin, hair or nail problem is worrying you, please see a doctor.
+keep_reading: Keep reading
+related_articles: Related articles
+related_treatments_post: Treatments related to this article
+
 groups:
   dermatology: Skin conditions
   hair-nail: Hair & nail
@@ -64,5 +80,7 @@ footer_tagline: Dermatology and aesthetic care for skin, hair and nails in Salem
 footer_visit: Visit us
 footer_treatments: Treatments
 footer_clinic: Clinic
+footer_blog: Blog
+footer_articles: Latest articles
 footer_rights: All rights reserved.
 privacy: Privacy policy

@@ -32,6 +32,8 @@ defaults:
     values: { layout: page, lang: en }
   - scope: { path: "services" }
     values: { layout: service, parent: services, schema_type: MedicalWebPage }
+  - scope: { path: "blog" }
+    values: { layout: post, parent: blog, schema_type: [MedicalWebPage, BlogPosting] }
   - scope: { path: "ta" }
     values: { lang: ta }
 
