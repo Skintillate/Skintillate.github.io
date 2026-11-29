@@ -14,7 +14,7 @@ conditions: [Telogen effluvium, Androgenetic alopecia, Alopecia areata, Seborrhe
 related: hair-loss,clinical-dermatology
 summary:
   - Shedding up to about 100 hairs a day is normal. Heavier or longer-lasting shedding is worth checking.
-  - Most hair fall has a cause that can be found: a recent illness, nutrition, hormones, scalp conditions, medicines or inherited pattern thinning.
+  - "Most hair fall has a cause that can be found: a recent illness, nutrition, hormones, scalp conditions, medicines or inherited pattern thinning."
   - Treatment depends on the cause, and hair grows slowly, so progress is judged over months, not weeks.
   - Supplements and "quick fix" oils do not replace finding the cause.
 faq:
