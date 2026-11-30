@@ -40,11 +40,12 @@ status_opens_tomorrow: Closed now · opens tomorrow at 11 AM
 status_opens_monday: Closed now · opens Monday at 11 AM
 address_title: Address
 address_lines:
-  - "No: 54, Srinivasa Complex,"
-  - Nagaramalai Main Road,
-  - Dhurpathi Amman Kovil Opposite,
-  - North Alagapuram, Salem – 636 016
-landmark: Opposite Dhurpathi Amman Kovil on Nagaramalai Main Road
+  - "No.54, Srinivasa Complex,"
+  - Nagaramalai Main Rd,
+  - opposite Draupathi Amman Kovil,
+  - North Alagapuram, Fairlands,
+  - Salem, Tamil Nadu 636016
+landmark: Opposite Draupathi Amman Kovil on Nagaramalai Main Road
 
 learn_more: Learn more
 view_all_services: View all treatments

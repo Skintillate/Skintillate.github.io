@@ -22,7 +22,7 @@ Doctor-led, personal care: Dr. Kiruthika (TNMC Reg. No. 117795) sees and treats 
 
 - Static Jekyll site built by GitHub Pages on push to `main`; custom domain via GoDaddy DNS.
 - Clinic data lives in `_data/clinic.yml`, treatments in `_data/services.yml`, interface text in `_data/i18n/en.yml`.
-- Address (use exactly): No: 54, Srinivasa Complex, Nagaramalai Main Road, Dhurpathi Amman Kovil Opposite, North Alagapuram, Salem - 636 016.
+- Address (use exactly): No.54, Srinivasa Complex, Nagaramalai Main Rd, opposite Draupathi Amman Kovil, North Alagapuram, Fairlands, Salem, Tamil Nadu 636016.
 - Hours: Mon–Sat 11AM–7PM, Sunday closed.
 - Treatment pages are drafted by Claude and reviewed by Dr. Kiruthika (`last_reviewed:` front matter; checklist in `CONTENT-REVIEW.md`).
 
