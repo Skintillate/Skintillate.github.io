@@ -378,6 +378,14 @@ h3 { font-size: 1.45rem; }
 @media (max-width: 960px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }
 
+/* Touch: footer and breadcrumb links reach the 44px target size */
+@media (pointer: coarse) {
+  .footer-links li { padding: 0; }
+  .footer-links a, .footer-link-strong, .site-footer address a, .breadcrumbs a {
+    display: inline-flex; align-items: center; min-height: 44px;
+  }
+}
+
 /* ---------- Mobile call bar ---------- */
 .mobile-bar { display: none; }
 @media (max-width: 760px) {
