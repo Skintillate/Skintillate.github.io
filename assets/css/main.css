@@ -126,7 +126,7 @@ h3 { font-size: 1.45rem; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); margin-right: auto; }
 .brand-mark { height: 50px; width: auto; }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
-.brand-prefix { font-size: .72rem; letter-spacing: .08em; color: var(--muted); margin-bottom: 3px; }
+.brand-prefix { font-size: .75rem; letter-spacing: .08em; color: var(--muted); margin-bottom: 3px; }
 .brand-name { font: 600 1.75rem/1 var(--font-display); color: var(--brand-ink); }
 .brand-skin { color: var(--rose); }
 
@@ -275,7 +275,7 @@ h3 { font-size: 1.45rem; }
 .social-link { margin: 12px 0 0; }
 .social-link a { display: inline-flex; align-items: center; gap: .4em; min-height: 48px; text-decoration: none; }
 .social-link a:hover .social-handle { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .32em; text-decoration-skip-ink: none; }
-.hours { width: 100%; border-collapse: collapse; }
+.hours { font-variant-numeric: tabular-nums; width: 100%; border-collapse: collapse; }
 .hours th, .hours td { text-align: left; padding: 8px 0; border-bottom: 1px solid var(--line); font-weight: 400; }
 .hours td { text-align: right; }
 .hours .closed td { color: var(--rose); }
@@ -314,7 +314,7 @@ h3 { font-size: 1.45rem; }
 .doctor-mini > span { min-width: 0; }
 .doctor-mini > span > span { display: block; font-size: .9rem; color: var(--muted); line-height: 1.4; } /* direct children only: the inner .nowrap "Ex-Senior" stays inline */
 .doctor-mini strong { display: block; font-size: 1.05rem; color: var(--ink); }
-.doctor-mini-label { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem !important; color: var(--sage) !important; }
+.doctor-mini-label { text-transform: uppercase; letter-spacing: .12em; font-size: .78rem !important; color: var(--sage) !important; }
 @media (max-width: 960px) {
   .service-layout { grid-template-columns: 1fr; }
   .service-aside { position: static; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: start; }
@@ -328,7 +328,7 @@ h3 { font-size: 1.45rem; }
 .prose li { margin: .35em 0; }
 .prose ul li::marker { color: var(--rose-soft); }
 .prose strong { font-weight: 500; color: var(--ink); }
-.prose table { width: 100%; border-collapse: collapse; margin: 1.2em 0; font-size: .97rem; }
+.prose table { font-variant-numeric: tabular-nums; width: 100%; border-collapse: collapse; margin: 1.2em 0; font-size: .97rem; }
 .prose th, .prose td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .prose th { font-weight: 500; background: var(--tint); }
 
