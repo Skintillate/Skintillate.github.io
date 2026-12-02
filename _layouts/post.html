@@ -5,7 +5,9 @@ layout: default
 {%- assign minutes = content | number_of_words | divided_by: 200 | plus: 1 -%}
 {% include breadcrumbs.html %}
 <article class="service post">
-  <header class="page-hero container">
+  {%- comment -%} Article text can be in a language that has no interface strings yet (the chrome then falls back to English), so mark the article's own language. {%- endcomment -%}
+  {%- capture article_lang %}{% if lang != site.lang %} lang="{{ lang }}"{% endif %}{% endcapture %}
+  <header class="page-hero container"{{ article_lang }}>
     <p class="eyebrow eyebrow-list">{% include icon.html name="leaf" %}<span>{{ page.season }}</span><span>{{ t.groups[page.group] }}</span></p>
     <h1>{{ page.heading }}</h1>
     <p class="lead">{{ page.intro }}</p>
@@ -17,7 +19,7 @@ layout: default
   </header>
 
   <div class="container service-layout">
-    <div class="prose">
+    <div class="prose"{{ article_lang }}>
       {%- if page.summary %}
       <aside class="takeaways" aria-labelledby="takeaways-title">
         <h2 id="takeaways-title" class="takeaways-title">{% include icon.html name="check" %}{{ t.in_short }}</h2>
