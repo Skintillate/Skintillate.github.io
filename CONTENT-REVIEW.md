@@ -51,20 +51,30 @@ Once an article is approved, add `last_reviewed:` with the date to its front mat
 - **Consultation room:** the current photo is small (408 px wide). A higher-resolution photo would help.
 - **Optional:** a landscape photo of the clinic building and entrance from the road. It helps patients find the clinic and helps Google Maps.
 
-## Tamil translation (hidden preview)
+## Tamil translations (hidden previews)
 
-`ta/blog/dry-itchy-skin-in-winter.md` is a Tamil version of the dry-skin article. It is **hidden from search engines** (`noindex`, not in the sitemap or `llms.txt`, not linked from any page) and is reachable only by its direct address, `/ta/blog/dry-itchy-skin-in-winter/`. It does not say "Medically reviewed" yet.
+Two articles have a Tamil version: `ta/blog/dry-itchy-skin-in-winter.md` (dry skin) and `ta/blog/hair-fall-causes-and-tests.md` (hair fall). They are **hidden from search engines** (`noindex`, not in the sitemap or `llms.txt`, not linked from any page) and are reachable only by their direct addresses, `/ta/blog/dry-itchy-skin-in-winter/` and `/ta/blog/hair-fall-causes-and-tests/`. They do not say "Medically reviewed" yet.
 
-Please read it against the English article and check:
+Please read each against its English article and check:
 
 - [ ] The Tamil says the same thing as the English, with nothing added, dropped or softened. Medical statements matter most: the diabetes foot warning, steroid creams, the eczema table and the "when to see a dermatologist" list.
 - [ ] The mix of Tamil and English words (moisturiser, eczema, barrier, cleanser and so on) is how you would speak to patients, or whether more should be in Tamil.
 - [ ] Your name in Tamil is spelled the way you want it ("Dr. கிருத்திகா").
-- [ ] Wording flagged while preparing the page, for you to decide:
-  - Shins, forearms, hands, elbows and heels are the English list. The Tamil says "முழங்கால்" (knee) where it means shins, and has no word for forearms.
-  - Heel is written "குதிங்கால்". Is "குதிகால்" the spelling you want?
-  - "Underactive thyroid" is "குறைவான thyroid", which could be read as "less thyroid".
-  - The word "First" is left in English in the sentence about where dryness shows first.
-  - The title, description, intro and "In short" points were not in the supplied text. They were translated for the page and need the same review.
+- [ ] Wording flagged while preparing the pages, for you to decide:
+  - **Dry skin article**
+    - Shins, forearms, hands, elbows and heels are the English list. The Tamil says "முழங்கால்" (knee) where it means shins, and has no word for forearms.
+    - Heel is written "குதிங்கால்". Is "குதிகால்" the spelling you want?
+    - "Underactive thyroid" is "குறைவான thyroid", which could be read as "less thyroid".
+    - The word "First" is left in English in the sentence about where dryness shows first.
+    - The title, description, intro and "In short" points were not in the supplied text. They were translated for the page and need the same review.
+  - **Hair fall article**
+    - "வழுக்கைத்தலை" is used for "bald patches" (it means a bald head). Would "வழுக்கைத் திட்டுகள்" be better?
+    - "தடவலாக முடி உதிர்வு" is used for patchy hair loss (alopecia areata). Is that the term you use?
+    - "நீண்ட கால tests" says long-term tests, where the English says a long list of tests.
+    - "தழும்புகள்" (scars) is used for a patchy scalp. Is that what you mean?
+    - The "when to see a dermatologist" box opens with "…appointment புக் செய்யவும், ஒருவேளை:", where "ஒருவேளை" reads as "perhaps".
+    - Small spelling slips: "பொதுவாகக் சரியாகிவிடும்" and "மெலிடல்".
+    - Your name is written "Dr. Kiruthika" in English letters here, but "Dr. கிருத்திகா" in the dry-skin article. Please pick one.
+    - The title, description, intro and "In short" points were translated for the page and need review.
 
-When it is approved, add `last_reviewed:` with the date to the front matter. To publish it, remove `noindex: true`, add `ref: blog-dry-skin-winter` so the English and Tamil pages link to each other, and add the Tamil interface strings (`_data/i18n/ta.yml`).
+When an article is approved, add `last_reviewed:` with the date to its front matter. To publish it, remove `noindex: true`, add the same `ref` as its English article (`blog-dry-skin-winter` or `blog-hair-fall`) so the two pages link to each other, and add the Tamil interface strings (`_data/i18n/ta.yml`).
