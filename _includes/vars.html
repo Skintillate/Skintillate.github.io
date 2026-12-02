@@ -6,7 +6,13 @@
 {%- assign lang = page.lang | default: site.lang -%}
 {%- assign t = site.data.i18n[lang] | default: site.data.i18n[site.lang] -%}
 {%- assign clinic = site.data.clinic -%}
-{%- if lang == site.lang -%}{%- assign lp = "" -%}{%- else -%}{%- assign lp = "/" | append: lang -%}{%- endif -%}
+{%- comment -%} The /ta prefix is used only once that language has a home page, so a lone hidden page links to the English site instead of to pages that do not exist yet. {%- endcomment -%}
+{%- assign lp = "" -%}
+{%- if lang != site.lang -%}
+  {%- assign lang_home = "/" | append: lang | append: "/" -%}
+  {%- assign lang_home_pages = site.pages | where: "url", lang_home -%}
+  {%- if lang_home_pages.size > 0 -%}{%- assign lp = "/" | append: lang -%}{%- endif -%}
+{%- endif -%}
 {%- if page.ref -%}
   {%- assign translations = site.pages | where: "ref", page.ref | sort: "lang" -%}
 {%- else -%}
