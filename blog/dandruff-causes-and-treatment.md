@@ -9,6 +9,7 @@ intro: "Dandruff is very common and is not caused by poor hygiene. It tends to f
 season: "Winter care"
 group: hair-nail
 published: 2026-12-08
+last_reviewed: 2026-12-10
 summary:
   - "Dandruff comes from a normal scalp yeast and the scalp's reaction to it. It is not an infection you catch and not a sign of a dirty scalp."
   - "Medicated shampoos work when they stay on the scalp for 5 to 10 minutes and are used regularly."
