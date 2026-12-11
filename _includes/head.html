@@ -42,3 +42,6 @@
 <link rel="stylesheet" href="/assets/css/main.css?v={{ site.time | date: '%s' }}">
 {% include schema.html %}
 {% include analytics.html %}
+{%- if page.ref == "home" and page.lang != "ta" %}
+<meta name="business-profile-verification" content="TvyVD6ofdkGoHSKKLaBdgUW9tw-1sdLv-1aUVLZ9X0A">
+{%- endif %}
