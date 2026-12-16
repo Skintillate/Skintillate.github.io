@@ -26,6 +26,12 @@ exclude:
   - PRODUCT.md
   - DESIGN.md
   - .bundle
+  # Raw/edited photo working folders (hundreds of MB): never publish; optimised copies live in assets/img/new
+  - assets/img/clinic
+  - assets/img/clinic-edited
+  - assets/img/clinic-final
+  - assets/img/clinic-gemini
+  - assets/img/clinic-gemini-settings
 
 defaults:
   - scope: { path: "" }

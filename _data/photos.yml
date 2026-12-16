@@ -1,0 +1,47 @@
+# Clinic photo sets. Pages pick a set with `photoset:` in front matter
+# (default: new, set in _includes/photo.html). Each key lists responsive files, smallest first.
+# `new` = DSLR shots from assets/img/clinic-final, optimised in assets/img/new.
+# `current` = the previous photos, kept (files still in assets/img) so they can be restored
+# by changing that default to "current".
+current:
+  personal_arch:
+    - { f: skintillate-skin-clinic-salem-reception-640.webp, w: 640, h: 483 }
+    - { f: skintillate-skin-clinic-salem-reception-1085.webp, w: 1085, h: 819 }
+  reception_arch:
+    - { f: skintillate-skin-clinic-salem-reception-640.webp, w: 640, h: 483 }
+    - { f: skintillate-skin-clinic-salem-reception-1085.webp, w: 1085, h: 819 }
+  comfort_arch:
+    - { f: skintillate-in-house-pharmacy-640.webp, w: 640, h: 579 }
+  consultation_room:
+    - { f: skintillate-consultation-room-408.webp, w: 408, h: 306 }
+  procedure_room:
+    - { f: skintillate-procedure-room-640.webp, w: 640, h: 562 }
+    - { f: skintillate-procedure-room-1200.webp, w: 1200, h: 1054 }
+  pharmacy:
+    - { f: skintillate-in-house-pharmacy-640.webp, w: 640, h: 579 }
+    - { f: skintillate-in-house-pharmacy-758.webp, w: 758, h: 686 }
+  waiting_area:
+    - { f: skintillate-clinic-waiting-area-640.webp, w: 640, h: 528 }
+    - { f: skintillate-clinic-waiting-area-1088.webp, w: 1088, h: 898 }
+new:
+  reception_arch:
+    - { f: new/skintillate-reception-arch-480.webp, w: 480, h: 600 }
+    - { f: new/skintillate-reception-arch-960.webp, w: 960, h: 1200 }
+  comfort_arch:
+    - { f: new/skintillate-comfort-arch-480.webp, w: 480, h: 600 }
+    - { f: new/skintillate-comfort-arch-960.webp, w: 960, h: 1200 }
+  personal_arch:
+    - { f: new/skintillate-personal-arch-480.webp, w: 480, h: 600 }
+    - { f: new/skintillate-personal-arch-960.webp, w: 960, h: 1200 }
+  consultation_room:
+    - { f: new/skintillate-consultation-room-640.webp, w: 640, h: 426 }
+    - { f: new/skintillate-consultation-room-1200.webp, w: 1200, h: 800 }
+  procedure_room:
+    - { f: new/skintillate-procedure-room-640.webp, w: 640, h: 426 }
+    - { f: new/skintillate-procedure-room-1200.webp, w: 1200, h: 800 }
+  pharmacy:
+    - { f: new/skintillate-pharmacy-640.webp, w: 640, h: 426 }
+    - { f: new/skintillate-pharmacy-1200.webp, w: 1200, h: 800 }
+  waiting_area:
+    - { f: new/skintillate-waiting-area-640.webp, w: 640, h: 426 }
+    - { f: new/skintillate-waiting-area-1200.webp, w: 1200, h: 800 }
