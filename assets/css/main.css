@@ -113,6 +113,8 @@ h3 { font-size: 1.45rem; }
 .btn-sm { min-height: 40px; padding: .45em 1.1em; font-size: .95rem; }
 .button-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 1.6rem; }
 .button-row.stack { flex-direction: column; margin-top: 1rem; }
+/* Phones: buttons grow to fill the row, so a wrapped pair becomes two equal full-width pills, not a long and a short one */
+@media (max-width: 560px) { .button-row > .btn { flex: 1 1 auto; } }
 
 /* ---------- Header ---------- */
 .site-header {
@@ -161,7 +163,8 @@ h3 { font-size: 1.45rem; }
 
 /* ---------- Breadcrumbs ---------- */
 .breadcrumbs { padding-top: 20px; font-size: .9rem; color: var(--muted); }
-.breadcrumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; }
+.breadcrumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; }
+.breadcrumbs li { display: inline-flex; align-items: center; } /* keeps text, "/" and the 44px touch-target links on one line */
 .breadcrumbs li + li::before { content: "/"; margin: 0 .6em; color: var(--line); }
 .breadcrumbs a { color: var(--muted); text-decoration: none; }
 .breadcrumbs a:hover { color: var(--rose); text-decoration: underline; }
@@ -359,7 +362,11 @@ h3 { font-size: 1.45rem; }
 .cta-buttons { margin-top: 0; }
 
 /* ---------- Footer ---------- */
-.site-footer { background: var(--maroon); color: var(--on-dark); padding: 64px 0 24px; font-size: .97rem; }
+.site-footer { background: var(--maroon); color: var(--on-dark); padding: 64px 0 24px; font-size: .97rem; position: relative; }
+/* Curved top edge, after the reception counter: the maroon rises into the section above along one long S-sweep.
+   Transparent above, so any section colour shows through. */
+.footer-curve { position: absolute; left: 0; bottom: calc(100% - 1px); width: 100%; height: clamp(36px, 6vw, 84px); display: block; pointer-events: none; }
+.footer-curve-fill { fill: var(--maroon); }
 .site-footer a { color: var(--on-dark); text-decoration-color: rgba(248, 236, 233, .4); }
 .site-footer a:hover { color: #fff; }
 .site-footer :focus-visible { outline-color: var(--on-dark); } /* rose ring is 1.9:1 on maroon; on-dark is 10.8:1 */
