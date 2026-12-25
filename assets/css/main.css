@@ -163,7 +163,8 @@ h3 { font-size: 1.45rem; }
 
 /* ---------- Breadcrumbs ---------- */
 .breadcrumbs { padding-top: 20px; font-size: .9rem; color: var(--muted); }
-.breadcrumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; }
+.breadcrumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; }
+.breadcrumbs li { display: inline-flex; align-items: center; } /* keeps text, "/" and the 44px touch-target links on one line */
 .breadcrumbs li + li::before { content: "/"; margin: 0 .6em; color: var(--line); }
 .breadcrumbs a { color: var(--muted); text-decoration: none; }
 .breadcrumbs a:hover { color: var(--rose); text-decoration: underline; }
