@@ -113,6 +113,8 @@ h3 { font-size: 1.45rem; }
 .btn-sm { min-height: 40px; padding: .45em 1.1em; font-size: .95rem; }
 .button-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 1.6rem; }
 .button-row.stack { flex-direction: column; margin-top: 1rem; }
+/* Phones: buttons grow to fill the row, so a wrapped pair becomes two equal full-width pills, not a long and a short one */
+@media (max-width: 560px) { .button-row > .btn { flex: 1 1 auto; } }
 
 /* ---------- Header ---------- */
 .site-header {
