@@ -1,6 +1,6 @@
 ---
 ref: anti-ageing
-title: Botox, Fillers & Anti-Ageing Treatment in Salem | Skintillate
+title: Botox, Fillers & Anti-Ageing Treatment in Salem
 description: Anti-ageing treatments in Salem by a dermatologist, including Botox for wrinkles, hyaluronic acid fillers, skin boosters, microneedling and laser rejuvenation.
 heading: "Anti-Ageing Treatments in Salem: Botox, Fillers & Skin Rejuvenation"
 nav_title: Anti-Ageing, Botox & Fillers
@@ -61,6 +61,6 @@ Not every concern needs injections. Treatments that improve skin quality, tone a
 - Injections given by a dermatologist with a thorough knowledge of facial anatomy.
 - Treatments are postponed during pregnancy and breastfeeding. Tell us about any medicines you take, especially blood thinners.
 
-## Why choose Skintillate
+## Why choose Dr. Kiruthika's Skintillate Skin Clinic
 
 Aesthetic medicine is a particular interest of [Dr. Kiruthika](/dr-kiruthika/), who has trained at PGIMER, Chandigarh and served as faculty at national and international conferences. Her approach is evidence-based and focused on natural-looking results.

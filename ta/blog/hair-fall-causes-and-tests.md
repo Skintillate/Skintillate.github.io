@@ -6,7 +6,7 @@ noindex: true
 layout: post
 parent: blog
 schema_type: [MedicalWebPage, BlogPosting]
-title: "முடி உதிர்வு: காரணங்கள், tests மற்றும் எப்போது மருத்துவரைப் பார்க்க வேண்டும் | Skintillate"
+title: "முடி உதிர்வு: காரணங்கள், tests மற்றும் எப்போது மருத்துவரைப் பார்க்க வேண்டும் | Dr. Kiruthika's Skintillate Skin Clinic"
 description: ஒரு நாளைக்கு எவ்வளவு முடி உதிர்வது இயல்பு, முடி உதிர்வுக்கான பொதுவான காரணங்கள், dermatologist பரிந்துரைக்கக்கூடிய tests, சேலத்தில் முடி மெலிந்தால் எப்போது மருத்துவ உதவி பெற வேண்டும் என்பது பற்றிய வழிகாட்டி.
 heading: "முடி உதிர்வு: எது இயல்பு, என்ன காரணம், எந்த tests உதவும்"
 nav_title: "முடி உதிர்வு: காரணங்களும் tests-ம்"

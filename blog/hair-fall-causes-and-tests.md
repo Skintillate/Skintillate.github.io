@@ -1,6 +1,6 @@
 ---
 ref: blog-hair-fall
-title: "Hair Fall: Causes, Tests and When to See a Doctor | Skintillate"
+title: "Hair Fall: Causes, Tests and When to See a Doctor"
 description: What counts as normal hair shedding, the common causes of hair fall, which tests a dermatologist may suggest, and when to get help for thinning hair in Salem.
 heading: "Hair Fall: What Is Normal, What Causes It and Which Tests Help"
 nav_title: "Hair fall: causes and tests"
@@ -87,4 +87,4 @@ Hair grows slowly, about a centimetre a month. Improvement is usually judged aft
 > - Hair fall started after a new medicine
 {: .callout}
 
-At Skintillate, Dr. Kiruthika examines your scalp, looks for the cause and advises tests only where they are needed. Call or WhatsApp us to book a consultation.
+At Dr. Kiruthika's Skintillate Skin Clinic, she examines your scalp, looks for the cause and advises tests only where they are needed. Call or WhatsApp us to book a consultation.

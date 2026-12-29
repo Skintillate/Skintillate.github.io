@@ -1,6 +1,6 @@
 ---
 ref: laser-hair-removal
-title: Laser Hair Removal in Salem | Skintillate Skin Clinic
+title: Laser Hair Removal in Salem | Dr. Kiruthika's Skintillate Skin Clinic
 description: Diode laser hair removal in Salem for the face, underarms, arms, legs and body. Long-term hair reduction planned and supervised by dermatologist Dr. Kiruthika.
 heading: Laser Hair Removal in Salem
 nav_title: Laser Hair Removal
@@ -56,6 +56,6 @@ Excess facial or body hair in women can be a sign of a hormonal condition such a
 - Use sunscreen and avoid direct sun on treated areas.
 - Treated hairs shed over 1 to 3 weeks.
 
-## Why choose Skintillate
+## Why choose Dr. Kiruthika's Skintillate Skin Clinic
 
 Your laser hair removal is planned and supervised by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist, so your skin type, hair type and any hormonal causes are all taken into account. See our other [laser treatments](/services/laser-treatment/).

@@ -1,6 +1,6 @@
 ---
 ref: electrosurgery
-title: Wart, Skin Tag & Mole Removal in Salem | Skintillate
+title: Wart, Skin Tag & Mole Removal in Salem
 description: Quick in-clinic removal of warts, skin tags, moles, DPN and seborrhoeic keratoses in Salem using electrosurgery and electrofulguration by a dermatologist.
 heading: Wart, Skin Tag & Mole Removal in Salem
 nav_title: Wart, Skin Tag & Mole Removal
@@ -51,8 +51,8 @@ faq:
 
 ## Safety first
 
-Not every growth should simply be burnt off. A mole that is changing in size, shape or colour, has irregular edges, itches or bleeds should be examined by a dermatologist, and sometimes tested, before any treatment. This is why every removal at Skintillate starts with a proper examination.
+Not every growth should simply be burnt off. A mole that is changing in size, shape or colour, has irregular edges, itches or bleeds should be examined by a dermatologist, and sometimes tested, before any treatment. This is why every removal at Dr. Kiruthika's Skintillate Skin Clinic starts with a proper examination.
 
-## Why choose Skintillate
+## Why choose Dr. Kiruthika's Skintillate Skin Clinic
 
 Dermatologic surgery is a special interest of [Dr. Kiruthika](/dr-kiruthika/), whose research in this area has received medals at national conferences. Procedures are done in our dedicated procedure room.

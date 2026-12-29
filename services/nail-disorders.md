@@ -1,6 +1,6 @@
 ---
 ref: nail
-title: Nail Fungus & Nail Disorder Treatment in Salem | Skintillate
+title: Nail Fungus & Nail Disorder Treatment in Salem
 description: Treatment for fungal nail infection, ingrown toenails, paronychia, nail psoriasis, and brittle or discoloured nails in Salem by dermatologist Dr. Kiruthika.
 heading: Nail Disorder Treatment in Salem
 nav_title: Nail Disorders
@@ -47,6 +47,6 @@ Many nail conditions look alike. A fungal infection, for example, can look very 
 
 Because nails grow slowly, improvement is gradual. Expect to see the new, healthy nail growing out from the base over several months. Regular follow-up visits help make sure treatment is working.
 
-## Why choose Skintillate
+## Why choose Dr. Kiruthika's Skintillate Skin Clinic
 
-Nail conditions are easy to misdiagnose. At Skintillate you are examined and treated by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist (MD, DNB) whose training includes medical and surgical management of nail disorders.
+Nail conditions are easy to misdiagnose. At Dr. Kiruthika's Skintillate Skin Clinic you are examined and treated by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist (MD, DNB) whose training includes medical and surgical management of nail disorders.

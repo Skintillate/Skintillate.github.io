@@ -1,6 +1,6 @@
 ---
 ref: blog-dandruff
-title: "Dandruff: Why It Keeps Coming Back and How to Control It | Skintillate"
+title: "Dandruff: Why It Keeps Coming Back and How to Control It"
 description: "Why dandruff gets worse in winter, how to use an anti-dandruff shampoo the right way, when flakes are something else, and when to see a dermatologist in Salem."
 heading: "Dandruff: Why It Keeps Coming Back and How to Control It"
 nav_title: "Dandruff: why it comes back"
@@ -89,4 +89,4 @@ Some conditions look like dandruff but need different treatment:
 > - Scaling spreads to the face, ears, chest or other skin
 > - A child has scaly patches with hair loss
 
-At Skintillate, Dr. Kiruthika examines your scalp, checks whether the flakes are dandruff or another condition, and prescribes treatment that suits your scalp and hair. Call or WhatsApp us to book a consultation.
+At Dr. Kiruthika's Skintillate Skin Clinic, she examines your scalp, checks whether the flakes are dandruff or another condition, and prescribes treatment that suits your scalp and hair. Call or WhatsApp us to book a consultation.

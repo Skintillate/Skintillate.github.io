@@ -1,6 +1,6 @@
 ---
 ref: clinical-dermatology
-title: Skin Specialist in Salem – Clinical Dermatology | Skintillate
+title: Skin Specialist in Salem – Clinical Dermatology
 description: See a qualified dermatologist in Salem for eczema, psoriasis, skin allergies, urticaria, fungal infections, vitiligo, dandruff and other skin conditions.
 heading: "Skin Specialist in Salem: Clinical Dermatology"
 nav_title: Clinical Dermatology
@@ -57,6 +57,6 @@ Scabies, lichen planus, rosacea, drug reactions, persistent itching, skin change
 
 Many creams sold over the counter for itching, rashes or "fairness" contain strong steroids. They may give quick relief, but they can make fungal infections spread, thin the skin and cause acne, redness and pigmentation. Please bring every cream you have used to your consultation.
 
-## Why choose Skintillate
+## Why choose Dr. Kiruthika's Skintillate Skin Clinic
 
 You are seen by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist with an MD from PGIMER, Chandigarh, a DNB, and experience as a Senior Resident at JIPMER and PGIMER, where she managed a wide range of common and complex skin conditions.

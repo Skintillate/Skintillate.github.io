@@ -1,6 +1,6 @@
 ---
 ref: laser
-title: Laser Skin Treatment in Salem | Skintillate Skin Clinic
+title: Laser Skin Treatment in Salem | Dr. Kiruthika's Skintillate Skin Clinic
 description: Dermatologist-performed laser treatments in Salem, with fractional CO₂ laser for acne scars, stretch marks and skin texture, and diode laser for hair removal.
 heading: Laser Skin Treatments in Salem
 nav_title: Laser Treatments
@@ -48,6 +48,6 @@ Indian skin contains more melanin, which makes it more likely to darken or light
 3. The laser session usually takes 10 to 30 minutes, depending on the area.
 4. A soothing cream and sunscreen are applied afterwards, and you are given aftercare instructions.
 
-## Why choose Skintillate
+## Why choose Dr. Kiruthika's Skintillate Skin Clinic
 
-Lasers are powerful tools, and their safety and results depend on the hands using them. All laser treatments at Skintillate are planned and supervised by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist with a special interest in advanced aesthetic procedures.
+Lasers are powerful tools, and their safety and results depend on the hands using them. All laser treatments at Dr. Kiruthika's Skintillate Skin Clinic are planned and supervised by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist with a special interest in advanced aesthetic procedures.
