@@ -39,6 +39,7 @@
         <li><a href="{{ lp }}/blog/">{{ t.nav.blog }}</a></li>
         <li><a href="{{ lp }}/contact/">{{ t.nav.contact }}</a></li>
         <li><a href="{{ clinic.instagram }}" rel="noopener" target="_blank">{% include icon.html name="instagram" %} @{{ clinic.instagram_handle }}</a></li>
+        <li><a href="{{ clinic.youtube }}" rel="noopener" target="_blank">{% include icon.html name="youtube" %} @{{ clinic.youtube_handle }}</a></li>
       </ul>
       {%- assign footer_posts = site.pages | where: "layout", "post" | where: "lang", lang | sort: "published" | reverse %}
       {%- if footer_posts.size > 0 %}

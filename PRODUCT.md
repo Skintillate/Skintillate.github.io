@@ -41,7 +41,7 @@ Name: "Dr. Kiruthika's Skintillate Skin Clinic". Design direction was a refresh 
 
 ## Evidence on Hand
 
-Doctor registration (TNMC 117795), clinic address and geo coordinates (11.6772035, 78.1390042), Instagram, Practo and Justdial listings. No testimonials, case studies, prices or press; none may be invented.
+Doctor registration (TNMC 117795), clinic address and geo coordinates (11.6772035, 78.1390042), Instagram, YouTube, Practo and Justdial listings. No testimonials, case studies, prices or press; none may be invented.
 
 ## Product Principles
 
