@@ -36,7 +36,7 @@
     window.addEventListener('load', function () { setTimeout(load, 5000); });
   })();
 
-  // Count taps on the clinic's contact links: call, WhatsApp, email, directions, Instagram.
+  // Count taps on the clinic's contact links: call, WhatsApp, email, directions, Instagram, YouTube.
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
@@ -46,6 +46,7 @@
     else if (h.indexOf('mailto:') === 0) name = 'click_email';
     else if (/^https:\/\/(maps\.app\.goo\.gl|www\.google\.com\/maps)/.test(h)) name = 'click_directions';
     else if (h.indexOf('https://www.instagram.com/') === 0) name = 'click_instagram';
+    else if (h.indexOf('https://www.youtube.com/') === 0) name = 'click_youtube';
     if (!name) return;
     var where = a.closest('.mobile-bar') ? 'mobile_bar'
       : a.closest('.site-header') ? 'header'
