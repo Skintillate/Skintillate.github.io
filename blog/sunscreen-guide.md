@@ -1,7 +1,7 @@
 ---
 ref: blog-sunscreen
-title: "Sunscreen in Tamil Nadu's Heat: SPF, Oily Skin and How Much to Use | Skintillate"
-description: "How to choose a sunscreen for Salem's sun, what SPF and PA mean, how much to apply and how often, options for oily, acne-prone and pigmented skin, and when to see a dermatologist."
+title: "Sunscreen in Tamil Nadu's Heat: SPF, Oily Skin and How Much to Use"
+description: "How to choose a sunscreen for Salem's sun, what SPF and PA mean, how much to apply, options for oily, acne-prone and pigmented skin, and when to see a doctor."
 heading: "Sunscreen in Tamil Nadu's Heat: SPF, Oily Skin and How Much to Use"
 nav_title: "Sunscreen guide"
 excerpt: "What SPF and PA mean, how much sunscreen to use and how often, and which type suits oily, acne-prone or pigmented skin."
@@ -99,4 +99,4 @@ Mineral sunscreens can leave a white cast on brown skin. Tinted versions blend i
 > - A mole or spot changes in size, shape or colour, bleeds or does not heal
 > - Sunscreen keeps causing pimples, even with an oil-free formula
 
-At Skintillate, Dr. Kiruthika checks your skin type and any pigmentation, and recommends a sunscreen and daily routine that suits your skin. Call or WhatsApp us to book a consultation.
+At Dr. Kiruthika's Skintillate Skin Clinic, she checks your skin type and any pigmentation, and recommends a sunscreen and daily routine that suits your skin. Call or WhatsApp us to book a consultation.

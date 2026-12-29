@@ -1,6 +1,6 @@
 ---
 ref: acne
-title: Acne & Acne Scar Treatment in Salem | Skintillate
+title: Acne & Acne Scar Treatment in Salem
 description: Dermatologist-led treatment for pimples, acne and acne scars in Salem. Medicines, peels, microneedling, subcision and fractional CO₂ laser by Dr. Kiruthika.
 heading: Acne & Acne Scar Treatment in Salem
 nav_title: Acne & Acne Scars
@@ -67,6 +67,6 @@ The laser resurfaces the skin in microscopic columns, encouraging new collagen a
 
 Most people need several sessions, usually 4 to 6 weeks apart, and a combination of methods works better than any single one.
 
-## Why choose Skintillate
+## Why choose Dr. Kiruthika's Skintillate Skin Clinic
 
 Your treatment is planned and carried out by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist trained at PGIMER, Chandigarh, with a special interest in dermatologic surgery and aesthetic procedures. Consultation, procedures and your prescribed medicines are all available at the clinic.

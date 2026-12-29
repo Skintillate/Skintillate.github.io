@@ -1,6 +1,6 @@
 ---
 ref: blog-dry-skin-winter
-title: "Dry, Itchy Skin in Winter: Causes & Care | Skintillate"
+title: "Dry, Itchy Skin in Winter: Causes & Care"
 description: Why skin turns dry, itchy and cracked in the cooler months, simple daily care that helps, how to tell dryness from eczema, and when to see a dermatologist in Salem.
 heading: "Dry, Itchy Skin in Winter: What Helps and When to See a Doctor"
 nav_title: Dry, itchy skin in winter
@@ -99,4 +99,4 @@ Dry skin and eczema often start in the same way, but eczema needs different trea
 > - You are itchy all over without any rash
 {: .callout}
 
-At Skintillate, Dr. Kiruthika examines your skin, finds out whether the cause is dryness, eczema or something else, and plans treatment around it. You can read more about our [clinical dermatology care](/services/clinical-dermatology/), or call or WhatsApp to book a visit.
+At Dr. Kiruthika's Skintillate Skin Clinic, she examines your skin, finds out whether the cause is dryness, eczema or something else, and plans treatment around it. You can read more about our [clinical dermatology care](/services/clinical-dermatology/), or call or WhatsApp to book a visit.

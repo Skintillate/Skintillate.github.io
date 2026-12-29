@@ -1,6 +1,6 @@
 ---
 ref: chemical-peels
-title: Chemical Peels in Salem | Skintillate Skin Clinic
+title: Chemical Peels in Salem | Dr. Kiruthika's Skintillate Skin Clinic
 description: Dermatologist-supervised chemical peels in Salem for acne, pigmentation, melasma, tan removal, dull skin, open pores and fine lines, plus HydraFacial.
 heading: Chemical Peels in Salem
 nav_title: Chemical Peels
@@ -63,6 +63,6 @@ Peels are postponed if you have an active cold sore, infection, open wounds or s
 
 For a gentle glow without peeling, we also offer HydraFacial and other medi-facials, which deep-cleanse, exfoliate and hydrate the skin. These work well on their own or between peel sessions.
 
-## Why choose Skintillate
+## Why choose Dr. Kiruthika's Skintillate Skin Clinic
 
-Peels look simple, but the wrong peel can leave Indian skin darker. Every peel at Skintillate is chosen and supervised by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist trained at PGIMER, Chandigarh.
+Peels look simple, but the wrong peel can leave Indian skin darker. Every peel at Dr. Kiruthika's Skintillate Skin Clinic is chosen and supervised by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist trained at PGIMER, Chandigarh.

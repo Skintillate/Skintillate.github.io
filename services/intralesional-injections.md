@@ -1,6 +1,6 @@
 ---
 ref: intralesional
-title: Keloid & Alopecia Areata Injections in Salem | Skintillate
+title: Keloid & Alopecia Areata Injections in Salem
 description: Intralesional injections in Salem for keloids, thick scars, alopecia areata patches, painful acne cysts and nail psoriasis, given by dermatologist Dr. Kiruthika.
 heading: Intralesional Injections for Keloids, Scars & Alopecia Areata
 nav_title: Intralesional Injections
@@ -44,6 +44,6 @@ Mild pain at the injection site, temporary thinning, lightening or a slight dip 
 
 Keloids tend to come back, especially if they are simply cut out. Injections work best combined with silicone gel or sheets and, for some areas such as earlobes, pressure devices. Avoid new piercings or tattoos if you are prone to keloids.
 
-## Why choose Skintillate
+## Why choose Dr. Kiruthika's Skintillate Skin Clinic
 
-Intralesional treatment needs precise technique to work well and avoid side effects. Injections at Skintillate are given by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist with a special interest in dermatologic procedures.
+Intralesional treatment needs precise technique to work well and avoid side effects. Injections at Dr. Kiruthika's Skintillate Skin Clinic are given by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist with a special interest in dermatologic procedures.

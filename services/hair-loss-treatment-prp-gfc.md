@@ -1,6 +1,6 @@
 ---
 ref: hair-loss
-title: Hair Fall Treatment in Salem – PRP & GFC | Skintillate
+title: Hair Fall Treatment in Salem – PRP & GFC
 description: Dermatologist-led hair fall treatment in Salem. Diagnosis of the cause, medicines, and PRP and GFC therapy to support hair regrowth for thinning hair and alopecia.
 heading: Hair Fall & Hair Loss Treatment in Salem (PRP & GFC)
 nav_title: Hair Loss (PRP & GFC)
@@ -56,6 +56,6 @@ Dandruff and scalp inflammation are treated with medicated shampoos, lotions and
 ### Hair transplant consultation
 If your hair loss is advanced, Dr. Kiruthika can assess whether a hair transplant is suitable and guide you on the next steps.
 
-## Why choose Skintillate
+## Why choose Dr. Kiruthika's Skintillate Skin Clinic
 
 Hair loss treatment works best when the cause is correctly identified. Your assessment, medicines and PRP or GFC sessions are all handled by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist trained at PGIMER, Chandigarh.

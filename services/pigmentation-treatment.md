@@ -1,6 +1,6 @@
 ---
 ref: pigmentation
-title: Pigmentation & Melasma Treatment in Salem | Skintillate
+title: Pigmentation & Melasma Treatment in Salem
 description: Dermatologist care in Salem for melasma, dark spots on face, tan removal, dark circles and uneven skin tone, with prescription creams, peels and sun protection.
 heading: Pigmentation & Melasma Treatment in Salem
 nav_title: Pigmentation & Melasma
@@ -54,6 +54,6 @@ Gentle cleansing and hydrating treatments that brighten the skin and support the
 
 Melasma is a long-term condition. Treatment can lighten it considerably, but sun, heat and hormones can bring it back. A realistic aim is good control, with a simple maintenance routine once your skin has cleared.
 
-## Why choose Skintillate
+## Why choose Dr. Kiruthika's Skintillate Skin Clinic
 
 Pigmentation treatment in Indian skin needs care, because over-treatment can make it darker. Your plan is made by [Dr. Kiruthika](/dr-kiruthika/), a dermatologist trained at PGIMER, Chandigarh, who adjusts every cream and peel to your skin.

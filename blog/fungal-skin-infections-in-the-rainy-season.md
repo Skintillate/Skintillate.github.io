@@ -1,6 +1,6 @@
 ---
 ref: blog-fungal-rainy-season
-title: Fungal Skin Infections in the Rainy Season | Skintillate
+title: Fungal Skin Infections in the Rainy Season
 description: Why ringworm, groin and foot fungal infections and tinea versicolor rise in humid rainy weather in Salem, how to prevent them, and why steroid creams make them worse.
 heading: "Fungal Skin Infections in the Rainy Season: Signs, Prevention and Treatment"
 nav_title: Fungal infections in the rainy season
@@ -88,4 +88,4 @@ After examining the skin, and doing a simple test such as a scraping under the m
 > - You have diabetes, or the infection is on the scalp or nails
 {: .callout}
 
-At Skintillate, Dr. Kiruthika examines the skin, confirms that it is a fungal infection, and plans treatment and prevention around your lifestyle. Call or WhatsApp us to book a visit.
+At Dr. Kiruthika's Skintillate Skin Clinic, she examines the skin, confirms that it is a fungal infection, and plans treatment and prevention around your lifestyle. Call or WhatsApp us to book a visit.
